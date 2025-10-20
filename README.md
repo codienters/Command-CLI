@@ -1,2 +1,20 @@
-# Command-CLI
-Command-CLI an open-source, free alternative to Claude Code that leverages free AI models from OpenRouter, Hugging Face, and Google Gemini. This terminal-based agentic coding tool will understand your codebase, execute tasks, and help developers code faster through natural language commands.
+# Command-CLI (Milestone A)
+
+Starter repo for Command-CLI core runtime (Milestone A).
+
+## Quickstart
+
+```bash
+# clone
+# install
+npm ci
+
+# dev
+npm run dev
+
+# build
+npm run build
+
+# run
+node ./dist/bin/command.js run "echo hi"
+```
